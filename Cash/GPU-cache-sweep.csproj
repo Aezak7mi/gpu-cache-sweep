@@ -6,8 +6,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{6A4C7957-C03C-4BF5-9D1F-2FE108730EFD}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>Cash</RootNamespace>
-    <AssemblyName>Cash</AssemblyName>
+    <RootNamespace>GpuCacheSweep</RootNamespace>
+    <AssemblyName>gpu-cache-sweep</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
@@ -83,6 +83,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
