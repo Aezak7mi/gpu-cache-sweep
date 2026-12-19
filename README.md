@@ -27,7 +27,7 @@
 
 Установка и запуск
 
-1. Скачайте архив из раздела Releases.
+1. Скачайте архив из раздела [Releases]([https://github.com](https://github.com/Aezak7mi/gpu-cache-sweep/releases)
 2. Распакуйте его в любую папку и запустите gpu-cache-sweep.exe.
 3. Для очистки системных папок (например, в ProgramData) используйте кнопку перезапуска от имени администратора.
 Важно: после очистки первый запуск игр может занять больше времени — драйвер и игра заново скомпилируют шейдеры.
@@ -48,7 +48,7 @@ Features
 
 Installation & Usage
 
-1. Download the archive from Releases.
+1. Download the archive from [Releases]([https://github.com](https://github.com/Aezak7mi/gpu-cache-sweep/releases)
 2. Extract it to any folder and run gpu-cache-sweep.exe.
 3. To clean system folders (such as ProgramData), use the restart as administrator button.
 Note: After clearing the cache, the first launch of a game may take longer while the driver and game recompile shaders.
