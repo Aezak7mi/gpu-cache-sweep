@@ -38,6 +38,8 @@
 • VirusTotal: [VirusTotal](https://www.virustotal.com/gui/file/879756d4523ccf27b4bef1236a1e5526a5b9e278fb0e7027ac970cc54f49d347?nocache=1)
 Небольшое число срабатываний у ML-движков связано с тем, что свежий .exe не имеет платной цифровой подписи и работает с реестром и удалением файлов. Исходный код открыт и собирается через Visual Studio (Cash.slnx → конфигурация Release).
 
+!!! Программа находится на стадии активной разработки, пожалуйста, если вы нашли баг или какую либо проблему, сообщите об этом.!!!
+
 English
 
 Lightweight Windows utility for clearing AMD, NVIDIA, Intel, DirectX, and Steam shader caches with a GPU-adaptive color theme.
@@ -64,3 +66,5 @@ File Verification
 • SHA-256 (gpu-cache-sweep.exe): 879756D4523CCF27B4BEF1236A1E5526A5B9E278FB0E7027AC970CC54F49D347
 • VirusTotal: [VirusTotal](https://www.virustotal.com/gui/file/879756d4523ccf27b4bef1236a1e5526a5b9e278fb0e7027ac970cc54f49d347?nocache=1)
 A few ML-based antivirus detections are expected for a new unsigned executable that reads the registry and deletes files. Full source code is available in this repository and builds in Visual Studio (Cash.slnx → Release).
+
+!!! The program is in active development; please report it if you find a bug or any problem.!!!
