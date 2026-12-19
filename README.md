@@ -23,7 +23,7 @@
 - **Лог и история очисток**, плюс поддержка 4 языков (`RU`, `EN`, `UK`, `ZH`).
 
 ## Установка и запуск
-1. Скачайте архив из раздела [Releases](https://github.com/Aezak7mi/gpu-cache-sweep/releases)].
+1. Скачайте архив из раздела [Releases](https://github.com/Aezak7mi/gpu-cache-sweep/releases).
 2. Распакуйте его в любую папку и запустите `gpu-cache-sweep.exe`.
 3. Для очистки системных папок (например, в `ProgramData`) используйте кнопку перезапуска от имени администратора.
 
