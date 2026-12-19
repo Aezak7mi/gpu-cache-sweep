@@ -1,0 +1,46 @@
+name: Bug report
+description: Сообщить об ошибке / Report a bug
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версия приложения / App version
+      placeholder: v0.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Версия Windows / Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+
+  - type: input
+    id: gpu
+    attributes:
+      label: Видеокарта и драйвер / GPU & driver
+      placeholder: AMD Radeon / NVIDIA GeForce / Intel Arc
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Режим очистки / Cleanup mode
+      options:
+        - Light / Лёгкая
+        - Deep / Глубокая
+        - Expert / Эксперт
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Описание проблемы и лог / Details & log
+      placeholder: Что произошло и что записалось в лог очистки
+    validations:
+      required: true
