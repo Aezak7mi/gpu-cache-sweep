@@ -1,0 +1,51 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Setup NuGet
+        uses: nuget/setup-nuget@v2
+
+      - name: Restore packages
+        run: nuget restore gpu-cache-sweep.slnx
+
+      - name: Build Release
+        run: msbuild gpu-cache-sweep.slnx /p:Configuration=Release /p:Platform="Any CPU"
+
+      - name: Package zip and SHA-256
+        shell: pwsh
+        run: |
+          $ver = "${{ github.ref_name }}"
+          $out = "Cash\bin\Release"
+          $stage = "release_stage"
+          New-Item -ItemType Directory -Path $stage -Force | Out-Null
+          Copy-Item "$out\*.exe" $stage
+          if (Test-Path "$out\*.exe.config") { Copy-Item "$out\*.exe.config" $stage }
+          if (Test-Path "$out\*.dll") { Copy-Item "$out\*.dll" $stage }
+          $zip = "gpu-cache-sweep-$ver.zip"
+          Compress-Archive -Path "$stage\*" -DestinationPath $zip -Force
+          $hash = (Get-FileHash $zip -Algorithm SHA256).Hash
+          "$hash  $zip" | Out-File "$zip.sha256" -Encoding ascii
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            gpu-cache-sweep-*.zip
+            gpu-cache-sweep-*.zip.sha256
