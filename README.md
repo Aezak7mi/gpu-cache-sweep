@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <img src="assets/preview1.png" alt="gpu-cache-sweep screenshot" />
-  <img src="assets/preview2.png" alt="gpu-cache-sweep screenshot 2" />
+  <img src="assets/preview1.PNG" alt="gpu-cache-sweep screenshot" />
+  <img src="assets/preview2.PNG" alt="gpu-cache-sweep screenshot 2" />
 </p>
 
 ## Возможности
