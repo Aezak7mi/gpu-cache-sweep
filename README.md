@@ -27,10 +27,16 @@
 
 Установка и запуск
 
-1. Скачайте архив из раздела [Releases]([https://github.com](https://github.com/Aezak7mi/gpu-cache-sweep/releases)
+1. Скачайте архив из раздела [Releases](https://github.com/Aezak7mi/gpu-cache-sweep/releases).
 2. Распакуйте его в любую папку и запустите gpu-cache-sweep.exe.
 3. Для очистки системных папок (например, в ProgramData) используйте кнопку перезапуска от имени администратора.
 Важно: после очистки первый запуск игр может занять больше времени — драйвер и игра заново скомпилируют шейдеры.
+
+Проверка файла
+
+• SHA-256 (gpu-cache-sweep.exe): 879756D4523CCF27B4BEF1236A1E5526A5B9E278FB0E7027AC970CC54F49D347
+• VirusTotal: [VirusTotal](https://www.virustotal.com/gui/file/879756d4523ccf27b4bef1236a1e5526a5b9e278fb0e7027ac970cc54f49d347?nocache=1)
+Небольшое число срабатываний у ML-движков связано с тем, что свежий .exe не имеет платной цифровой подписи и работает с реестром и удалением файлов. Исходный код открыт и собирается через Visual Studio (Cash.slnx → конфигурация Release).
 
 English
 
@@ -48,7 +54,13 @@ Features
 
 Installation & Usage
 
-1. Download the archive from [Releases]([https://github.com](https://github.com/Aezak7mi/gpu-cache-sweep/releases)
+1. Download the archive from [Releases](https://github.com/Aezak7mi/gpu-cache-sweep/releases).
 2. Extract it to any folder and run gpu-cache-sweep.exe.
 3. To clean system folders (such as ProgramData), use the restart as administrator button.
 Note: After clearing the cache, the first launch of a game may take longer while the driver and game recompile shaders.
+
+File Verification
+
+• SHA-256 (gpu-cache-sweep.exe): 879756D4523CCF27B4BEF1236A1E5526A5B9E278FB0E7027AC970CC54F49D347
+• VirusTotal: [VirusTotal](https://www.virustotal.com/gui/file/879756d4523ccf27b4bef1236a1e5526a5b9e278fb0e7027ac970cc54f49d347?nocache=1)
+A few ML-based antivirus detections are expected for a new unsigned executable that reads the registry and deletes files. Full source code is available in this repository and builds in Visual Studio (Cash.slnx → Release).
